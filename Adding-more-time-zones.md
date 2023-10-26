@@ -24,7 +24,7 @@ There are 3 solutions:
 ## 2. Create my own API service
 Pros and cons are same, except this one is ~~free~~ cheaper (you still need to pay).
 
-## 3. Android's time zone provider
+## 3. Android's time zone provider (this is what Unitto uses)
 read more: https://source.android.com/docs/core/permissions/timezone-rules
 
 ### ✅Pros:
