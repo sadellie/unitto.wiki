@@ -35,4 +35,4 @@ read more: https://source.android.com/docs/core/permissions/timezone-rules
 
 ### ❌Cons:
 - Less time zones
-- Less frequent updates (or none if are unlucky)
+- Less frequent updates (or none if you are unlucky)
