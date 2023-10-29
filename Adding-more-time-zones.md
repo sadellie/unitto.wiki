@@ -12,7 +12,7 @@ This data always changes.
 There are 3 solutions:
 ## 1. Paid API service
 ### ✅Pros:
-- Almost all time zones
+- Almost all time zones and cities
 - Always up-to-date
 
 ### ❌Cons:
@@ -28,11 +28,12 @@ Pros and cons are same, except this one is ~~free~~ cheaper (you still need to p
 read more: https://source.android.com/docs/core/permissions/timezone-rules
 
 ### ✅Pros:
+- Almost all time zones
 - Free
 - No need to translate (provided by system)
 - Doesn't break Unitto
 - Works offline, never goes down
 
 ### ❌Cons:
-- Less time zones
+- Less cities
 - Less frequent updates (or none if you are unlucky)
