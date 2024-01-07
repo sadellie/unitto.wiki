@@ -1,1 +1,1 @@
-# 👉 https://sadellie.github.io/unitto/faq#add-time-zones 👈
+# 👉 https://sadellie.github.io/unitto/faq👈
