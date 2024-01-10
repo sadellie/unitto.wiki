@@ -1,1 +1,1 @@
-# 👉 https://sadellie.github.io/unitto/faq 👈
+# 👉 https://sadellie.github.io/unitto/help 👈
