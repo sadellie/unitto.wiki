@@ -7,6 +7,15 @@ Used in **Unit Converter** to update currency rates. Requests are made *only* wh
 ### `android.permission.ACCESS_NETWORK_STATE`
 Used in **Unit Converter** as a callback. Retries to update currency rates if there was an error (no network, for example) and the Internet connection is back. See: [NetworkUtils.kt](https://github.com/sadellie/unitto/blob/d7db2780c83cdda33335c5278cafe4148c5e7778/feature/converter/src/main/java/com/sadellie/unitto/feature/converter/NetworkUtils.kt) and [ConverterScreen.kt](https://github.com/sadellie/unitto/blob/6fcf340abac7d34d2de9b142bf8208b55a09079f/feature/converter/src/main/java/com/sadellie/unitto/feature/converter/ConverterScreen.kt)
 
+### android.permission.WAKE_LOCK
+Not used explicitly. Added automatically by Widget feature.
+
+### android.permission.RECEIVE_BOOT_COMPLETED
+Not used explicitly. Added automatically by Widget feature.
+
+### android.permission.FOREGROUND_SERVICE
+Not used explicitly. Added automatically by Widget feature.
+
 ### Non-free network service
 *Non-free* doesn't mean that you need to pay, put your credit card away. In this context it means that you can't host it on your machine (why the fuck would anyone want to host a currency API service?).
 
